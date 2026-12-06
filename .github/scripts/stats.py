@@ -59,7 +59,7 @@ THEMES = {
 def lang_color(name, i):
     return COLORS.get(name, FALLBACK[i % len(FALLBACK)])
 
-def top_langs(langs, n=8):
+def top_langs(langs, n=7):
     total = sum(langs.values()) or 1
     items = sorted(langs.items(), key=lambda kv: -kv[1])
     top = items[:n]
