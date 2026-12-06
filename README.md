@@ -2,7 +2,7 @@
 
 # polarspetroll
 
-<a href="https://github.com/polarspetroll"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=CS+student+at+Western+University;Backend+%C2%B7+Go+%C2%B7+Python+%C2%B7+Systems;Networks%2C+censorship+and+emergency+comms;Building+things+that+talk+to+hardware" alt="typing intro" /></a>
+<a href="https://github.com/polarspetroll"><img src="https://readme-typing-svg.demolab.com?<a href="https://github.com/polarspetroll"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=MSc+Business+Analytics+%40+Ivey;CS+undergrad+at+Western+University;Backend+%C2%B7+Go+%C2%B7+Python+%C2%B7+Systems;Networks%2C+censorship+and+emergency+comms" alt="typing intro" /></a>2%B7+Systems;Networks%2C+censorship+and+emergency+comms;Building+things+that+talk+to+hardware" alt="typing intro" /></a>
 
 <a href="mailto:polarspetroll@protonmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=protonmail&logoColor=6D4AFF" alt="Email"/></a>
 <a href="https://github.com/polarspetroll?tab=followers"><img src="https://img.shields.io/github/followers/polarspetroll?style=flat-square&logo=github&labelColor=0d1117&color=58a6ff" alt="Followers"/></a>
@@ -14,8 +14,8 @@
 
 ## About
 
-- Computer science undergrad at **Western University**
-- Research on **DNS signaling** for emergency communications in censored networks
+- MSc Business Analytics student at **Ivey Business School**, Western University
+- Undergrad CS thesis on **DNS signaling** for emergency communications in censored networks
 - Day to day: **Go**, **Python**, PostgreSQL, Linux, and the occasional microcontroller
 - Interested in networking, security, backend systems and applied AI
 
