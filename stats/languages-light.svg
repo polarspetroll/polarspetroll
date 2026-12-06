@@ -12,8 +12,7 @@
 <rect x="663.93" y="84" width="31.36" height="14" fill="#F7768E"/>
 <rect x="695.29" y="84" width="27.90" height="14" fill="#CC342D"/>
 <rect x="723.19" y="84" width="17.87" height="14" fill="#F34B7D"/>
-<rect x="741.06" y="84" width="14.52" height="14" fill="#89E051"/>
-<rect x="755.58" y="84" width="56.42" height="14" fill="#6e7681"/>
+<rect x="741.06" y="84" width="70.94" height="14" fill="#6e7681"/>
 </g>
 <circle cx="34.0" cy="134" r="6" fill="#3776AB"/>
 <text x="48.0" y="138" font-size="14" font-weight="600" fill="#1f2328">Python</text>
@@ -36,10 +35,7 @@
 <circle cx="426.0" cy="174" r="6" fill="#F34B7D"/>
 <text x="440.0" y="178" font-size="14" font-weight="600" fill="#1f2328">C++</text>
 <text x="440.0" y="194" font-size="12" fill="#656d76">2.3%</text>
-<circle cx="622.0" cy="174" r="6" fill="#89E051"/>
-<text x="636.0" y="178" font-size="14" font-weight="600" fill="#1f2328">Shell</text>
-<text x="636.0" y="194" font-size="12" fill="#656d76">1.9%</text>
-<circle cx="34.0" cy="214" r="6" fill="#6e7681"/>
-<text x="48.0" y="218" font-size="14" font-weight="600" fill="#1f2328">Other</text>
-<text x="48.0" y="234" font-size="12" fill="#656d76">7.2%</text>
+<circle cx="622.0" cy="174" r="6" fill="#6e7681"/>
+<text x="636.0" y="178" font-size="14" font-weight="600" fill="#1f2328">Other</text>
+<text x="636.0" y="194" font-size="12" fill="#656d76">9.0%</text>
 </svg>
