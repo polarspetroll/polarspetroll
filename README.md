@@ -12,10 +12,6 @@
 
 <br/>
 
-<p align="center"><img src="assets/terminal.svg" alt="Animated terminal: whoami, now, focus" width="760"/></p>
-
-<br/>
-
 ## About
 
 - MSc Business Analytics student at **Ivey Business School**, Western University
