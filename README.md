@@ -1,92 +1,79 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=polarspetroll&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Go%20%7C%20Hardware%20%7C%20Backend%20%7C%20Tinkering&descAlignY=60&descSize=18" width="100%"/>
+# polarspetroll
 
-<img src="planet.gif" width="100">
+<a href="https://github.com/polarspetroll"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=CS+student+at+Western+University;Backend+%C2%B7+Go+%C2%B7+Python+%C2%B7+Systems;Networks%2C+censorship+and+emergency+comms;Building+things+that+talk+to+hardware" alt="typing intro" /></a>
 
-<a href="https://github.com/polarspetroll"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=560&lines=Writing+Go+for+fun+and+hardware;Talking+to+Raspberry+Pi+GPIO+pins;Building+APIs+and+Telegram+bots;Making+USB+sticks+run+commands" alt="Typing SVG" /></a>
-
-<img src="https://komarev.com/ghpvc/?username=polarspetroll&style=for-the-badge&color=blueviolet" alt="views"/>
-<img src="https://img.shields.io/github/followers/polarspetroll?style=for-the-badge&logo=github&color=0b7285" alt="followers"/>
+<a href="mailto:polarspetroll@protonmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=protonmail&logoColor=6D4AFF" alt="Email"/></a>
+<a href="https://github.com/polarspetroll?tab=followers"><img src="https://img.shields.io/github/followers/polarspetroll?style=flat-square&logo=github&labelColor=0d1117&color=58a6ff" alt="Followers"/></a>
+<a href="https://polarspetroll.github.io"><img src="https://img.shields.io/badge/Website-0d1117?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="Website"/></a>
 
 </div>
 
----
+<br/>
 
-### About
+## About
 
-- Mostly write **Go**, with some **Ruby** and **Shell**
-- Love bridging software and hardware (GPIO, I2C LCDs, USB)
-- Build bots, APIs and small tools
-- Always tinkering with something new
+- Computer science undergrad at **Western University**
+- Research on **DNS signaling** for emergency communications in censored networks
+- Day to day: **Go**, **Python**, PostgreSQL, Linux, and the occasional microcontroller
+- Interested in networking, security, backend systems and applied AI
 
----
+<br/>
 
-### Tech Stack
+## Tech stack (live)
 
-<div align="center">
-<img src="go.png" width="45" title="Golang"/>
-<img src="ruby.png" width="28" title="Ruby"/>
-<img src="c.png" width="30" title="C"/>
-<img src="dart.png" width="30" title="Dart"/>
-<img src="bash.png" width="60" title="Bash"/>
-<img src="js.png" width="50" title="Javascript"/>
-<img src="python.png" width="32" title="Python"/>
-<img src="html.png" width="30" title="HTML"/>
-<img src="mysql.png" width="60" title="Mysql"/>
-<img src="ceh.png" width="30" title="CEH"/>
-<img src="docker.png" width="40" title="Docker"/>
-<img src="git.png" width="30" title="Git"/>
-<img src="hugo.png" width="60" title="Hugo"/>
-<img src="node.png" width="50" title="Nodejs"/>
-<img src="redis.png" width="35" title="Redis"/>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="stats/languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="stats/languages-light.svg">
+    <img alt="Languages across my public repositories" src="stats/languages-dark.svg" width="100%">
+  </picture>
+</p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="stats/overview-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="stats/overview-light.svg">
+    <img alt="GitHub overview" src="stats/overview-dark.svg" width="100%">
+  </picture>
+</p>
 
-### Projects
+<sub>Rebuilt every day from my public repos by a GitHub Action, so it never goes stale.</sub>
 
-| Project | What it does | Lang |
+<br/>
+
+## Featured work
+
+| Project | What it is | Stack |
 |---|---|---|
-| **Raspberry Pi GPIO controller** | GPIO control package using CGO | Go |
-| **I2C Liquid Crystal LCD library** | Drive LCD displays over I2C | Go |
-| **Telegram bot + web interface** | Bot with a web UI and caching | Go |
-| **Query escaping API** | Escapes different kinds of queries | Ruby |
-| **USB command runner** | Execute commands on any computer using a USB stick | Shell |
-| **External image tracking pixel** | Tracking pixel service | Go |
+| [**dns-signaling-thesis**](https://github.com/polarspetroll/dns-signaling-thesis) | Undergraduate thesis evaluating spoofed-source DNS signaling for emergency communications in censorship-modeled networks | Python |
+| [**ttc-ghost-bus**](https://github.com/polarspetroll/ttc-ghost-bus) | Counts TTC ghost trips with a Go poller and PostgreSQL on k3s/EC2 | Go, PostgreSQL |
+| [**vetvoice-ai**](https://github.com/polarspetroll/vetvoice-ai) | AI phone receptionist for a vet clinic that books, reschedules and cancels appointments by voice | Python, LiveKit, Twilio |
+| [**payment-reconciliation**](https://github.com/polarspetroll/payment-reconciliation) | Matches 50k bank and ERP payments, finds planted exceptions, measures accuracy, and runs the same job as a COBOL batch | COBOL |
 
-[**See all repositories**](https://github.com/polarspetroll?tab=repositories)
+<details>
+<summary><b>More projects</b></summary>
 
----
+<br/>
 
-### Stats
+- [**gopio**](https://github.com/polarspetroll/gopio): Raspberry Pi GPIO controller package (CGO)
+- [**LiquidCrystalRPI**](https://github.com/polarspetroll/LiquidCrystalRPI): I2C LCD library for Raspberry Pi in Go
+- [**EmailTracker**](https://github.com/polarspetroll/EmailTracker): external image tracking pixel in Go
+- [**EscapeAPI**](https://github.com/polarspetroll/EscapeAPI): an API for escaping different kinds of queries (Ruby)
+- [**TGShop**](https://github.com/polarspetroll/TGShop): Telegram bot with a web interface and caching (Go)
+- [**bad_pico**](https://github.com/polarspetroll/bad_pico): run commands on a computer from a USB stick (Shell)
 
-<div align="center">
+</details>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=polarspetroll&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=polarspetroll&layout=compact&theme=tokyonight&hide_border=true&langs_count=15" />
+<br/>
 
-<img src="https://streak-stats.demolab.com?user=polarspetroll&theme=tokyonight&hide_border=true" />
+## Contribution graph
 
-<img src="https://github-profile-trophy.vercel.app/?username=polarspetroll&theme=tokyonight&no-frame=true&row=1&column=7" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=polarspetroll&theme=tokyo-night&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-### Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/polarspetroll/polarspetroll/output/github-contribution-grid-snake-dark.svg" alt="snake" />
-</div>
-
----
-
-<div align="center"><i>Contact</i></div>
-<div align="center"><a href="mailto:polarspetroll@protonmail.com">Email</a></div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/polarspetroll/polarspetroll/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/polarspetroll/polarspetroll/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/polarspetroll/polarspetroll/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</p>
