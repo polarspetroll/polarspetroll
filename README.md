@@ -1,8 +1,8 @@
 <div align="center">
 
-# polarspetroll
+# Arian Firoozfar
 
-<a href="https://github.com/polarspetroll"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=MSc+Business+Analytics+%40+Ivey;CS+undergrad+at+Western+University;Backend+%C2%B7+Go+%C2%B7+Python+%C2%B7+Systems;Networks%2C+censorship+and+emergency+comms" alt="typing intro" /></a>
+<a href="https://github.com/polarspetroll"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=MSc+Business+Analytics+%40+Ivey;CS+undergrad+at+Western+University;Backend+%C2%B7+Go+%C2%B7+Python+%C2%B7+Systems;Networks%2C+censorship+and+emergency+comms" alt="Arian Firoozfar, MSc Business Analytics at Ivey" /></a>
 
 <a href="mailto:polarspetroll@protonmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=protonmail&logoColor=6D4AFF" alt="Email"/></a>
 <a href="https://github.com/polarspetroll?tab=followers"><img src="https://img.shields.io/github/followers/polarspetroll?style=flat-square&logo=github&labelColor=0d1117&color=58a6ff" alt="Followers"/></a>
@@ -16,7 +16,8 @@
 
 - MSc Business Analytics student at **Ivey Business School**, Western University
 - Undergrad CS thesis on **DNS signaling** for emergency communications in censored networks
-- Day to day: **Go**, **Python**, PostgreSQL, Linux, and the occasional microcontroller
+- Work spans **LLM and agent systems**, machine learning, analytics and BI, and backend and cloud engineering
+- Day to day: **Python**, **Go**, SQL, PostgreSQL, AWS, Docker and Linux, plus the occasional microcontroller
 - Interested in networking, security, backend systems and applied AI
 
 <br/>
@@ -40,6 +41,26 @@
 </p>
 
 <sub>Rebuilt every day from my public repos by a GitHub Action, so it never goes stale.</sub>
+
+<br/>
+
+## Skills
+
+| Category | Skills |
+|---|---|
+| **Programming** | Python, SQL, R, Java, C++, Go, JavaScript, TypeScript |
+| **Artificial Intelligence** | Generative AI, LLMs, AI Agents, RAG, MCP, Prompt Engineering, LLM Evaluation, Fine-Tuning, LoRA/QLoRA, DPO |
+| **Machine Learning** | PyTorch, Hugging Face, Scikit-learn, XGBoost, K-Means, Classification, Clustering, Computer Vision, NLP |
+| **Data Analytics** | Exploratory Data Analysis, Data Cleaning, Data Visualization, Data Validation, Data Reconciliation, Feature Engineering |
+| **Business Intelligence** | Power BI, Tableau, Excel, DAX, Power Query, KPI Dashboards |
+| **Statistical Analysis** | A/B Testing, Hypothesis Testing, Regression, ANOVA, Power Analysis, Experimental Design |
+| **Business Analysis** | Requirements Gathering, Stakeholder Interviews, Process Documentation, User Stories, Agile/Scrum, Root Cause Analysis |
+| **Software Engineering** | REST APIs, FastAPI, React, Object-Oriented Programming, Automated Testing, Distributed Systems |
+| **Cloud & DevOps** | AWS, Docker, Kubernetes, Terraform, CI/CD, GitHub Actions, Linux, Git |
+| **Databases** | PostgreSQL, Redis, BigQuery, IBM Db2 |
+| **Data Engineering** | Data Pipelines, Web Scraping, Pandas, NumPy, Polars, Workflow Automation |
+| **Mainframe Technology** | IBM Z, COBOL, JCL |
+| **Leadership** | Team Leadership, Recruitment, Project Coordination, Mentorship, Stakeholder Communication |
 
 <br/>
 
