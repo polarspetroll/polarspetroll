@@ -1,6 +1,6 @@
 <div align="center">
 
-# Arian Firoozfar
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:8250df,100:0fb5a7&height=170&section=header&text=Arian%20Firoozfar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%C2%B7%20AI%20%C2%B7%20Networks&descSize=16&descAlignY=58" width="100%" alt="Arian Firoozfar"/>
 
 <a href="https://github.com/polarspetroll"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=MSc+Business+Analytics+%40+Ivey;CS+undergrad+at+Western+University;Backend+%C2%B7+Go+%C2%B7+Python+%C2%B7+Systems;Networks%2C+censorship+and+emergency+comms" alt="Arian Firoozfar, MSc Business Analytics at Ivey" /></a>
 
@@ -9,6 +9,10 @@
 <a href="https://polarspetroll.github.io"><img src="https://img.shields.io/badge/Website-0d1117?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="Website"/></a>
 
 </div>
+
+<br/>
+
+<p align="center"><img src="assets/terminal.svg" alt="Animated terminal: whoami, now, focus" width="760"/></p>
 
 <br/>
 
@@ -98,3 +102,5 @@
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/polarspetroll/polarspetroll/output/github-contribution-grid-snake-dark.svg" width="100%">
   </picture>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0fb5a7,50:8250df,100:1f6feb&height=110&section=footer&animation=fadeIn" width="100%" alt=""/>
