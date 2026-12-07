@@ -5,37 +5,37 @@
 <clipPath id="c"><rect x="28" y="84" width="784" height="14" rx="7"/></clipPath>
 <rect x="28" y="84" width="784" height="14" rx="7" fill="#eaeef2"/>
 <g clip-path="url(#c)">
-<rect x="28.00" y="84" width="297.20" height="14" fill="#3776AB"/>
-<rect x="325.20" y="84" width="215.30" height="14" fill="#00ADD8"/>
-<rect x="540.50" y="84" width="63.87" height="14" fill="#E34C26"/>
-<rect x="604.37" y="84" width="59.55" height="14" fill="#7B5BD6"/>
-<rect x="663.93" y="84" width="31.36" height="14" fill="#F7768E"/>
-<rect x="695.29" y="84" width="27.90" height="14" fill="#CC342D"/>
-<rect x="723.19" y="84" width="17.87" height="14" fill="#F34B7D"/>
-<rect x="741.06" y="84" width="70.94" height="14" fill="#6e7681"/>
+<rect x="28.00" y="84" width="241.78" height="14" fill="#3776AB"/>
+<rect x="269.78" y="84" width="198.16" height="14" fill="#E34C26"/>
+<rect x="467.94" y="84" width="175.15" height="14" fill="#00ADD8"/>
+<rect x="643.09" y="84" width="48.45" height="14" fill="#7B5BD6"/>
+<rect x="691.54" y="84" width="25.51" height="14" fill="#F7768E"/>
+<rect x="717.05" y="84" width="22.70" height="14" fill="#CC342D"/>
+<rect x="739.75" y="84" width="14.54" height="14" fill="#F34B7D"/>
+<rect x="754.29" y="84" width="57.71" height="14" fill="#6e7681"/>
 </g>
 <circle cx="34.0" cy="134" r="6" fill="#3776AB"/>
 <text x="48.0" y="138" font-size="14" font-weight="600" fill="#1f2328">Python</text>
-<text x="48.0" y="154" font-size="12" fill="#656d76">37.9%</text>
-<circle cx="230.0" cy="134" r="6" fill="#00ADD8"/>
-<text x="244.0" y="138" font-size="14" font-weight="600" fill="#1f2328">Go</text>
-<text x="244.0" y="154" font-size="12" fill="#656d76">27.5%</text>
-<circle cx="426.0" cy="134" r="6" fill="#E34C26"/>
-<text x="440.0" y="138" font-size="14" font-weight="600" fill="#1f2328">HTML</text>
-<text x="440.0" y="154" font-size="12" fill="#656d76">8.1%</text>
+<text x="48.0" y="154" font-size="12" fill="#656d76">30.8%</text>
+<circle cx="230.0" cy="134" r="6" fill="#E34C26"/>
+<text x="244.0" y="138" font-size="14" font-weight="600" fill="#1f2328">HTML</text>
+<text x="244.0" y="154" font-size="12" fill="#656d76">25.3%</text>
+<circle cx="426.0" cy="134" r="6" fill="#00ADD8"/>
+<text x="440.0" y="138" font-size="14" font-weight="600" fill="#1f2328">Go</text>
+<text x="440.0" y="154" font-size="12" fill="#656d76">22.3%</text>
 <circle cx="622.0" cy="134" r="6" fill="#7B5BD6"/>
 <text x="636.0" y="138" font-size="14" font-weight="600" fill="#1f2328">CSS</text>
-<text x="636.0" y="154" font-size="12" fill="#656d76">7.6%</text>
+<text x="636.0" y="154" font-size="12" fill="#656d76">6.2%</text>
 <circle cx="34.0" cy="174" r="6" fill="#F7768E"/>
 <text x="48.0" y="178" font-size="14" font-weight="600" fill="#1f2328">COBOL</text>
-<text x="48.0" y="194" font-size="12" fill="#656d76">4.0%</text>
+<text x="48.0" y="194" font-size="12" fill="#656d76">3.3%</text>
 <circle cx="230.0" cy="174" r="6" fill="#CC342D"/>
 <text x="244.0" y="178" font-size="14" font-weight="600" fill="#1f2328">Ruby</text>
-<text x="244.0" y="194" font-size="12" fill="#656d76">3.6%</text>
+<text x="244.0" y="194" font-size="12" fill="#656d76">2.9%</text>
 <circle cx="426.0" cy="174" r="6" fill="#F34B7D"/>
 <text x="440.0" y="178" font-size="14" font-weight="600" fill="#1f2328">C++</text>
-<text x="440.0" y="194" font-size="12" fill="#656d76">2.3%</text>
+<text x="440.0" y="194" font-size="12" fill="#656d76">1.9%</text>
 <circle cx="622.0" cy="174" r="6" fill="#6e7681"/>
 <text x="636.0" y="178" font-size="14" font-weight="600" fill="#1f2328">Other</text>
-<text x="636.0" y="194" font-size="12" fill="#656d76">9.0%</text>
+<text x="636.0" y="194" font-size="12" fill="#656d76">7.4%</text>
 </svg>
