@@ -12,6 +12,32 @@
 
 <br/>
 
+## Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**dns-signaling-thesis**](https://github.com/polarspetroll/dns-signaling-thesis) | Undergraduate thesis evaluating spoofed-source DNS signaling for emergency communications in censorship-modeled networks | Python |
+| [**ttc-ghost-bus**](https://github.com/polarspetroll/ttc-ghost-bus) | Counts TTC ghost trips with a Go poller and PostgreSQL on k3s/EC2 | Go, PostgreSQL |
+| [**vetvoice-ai**](https://github.com/polarspetroll/vetvoice-ai) | AI phone receptionist for a vet clinic that books, reschedules and cancels appointments by voice | Python, LiveKit, Twilio |
+| [**payment-reconciliation**](https://github.com/polarspetroll/payment-reconciliation) | Matches 50k bank and ERP payments, finds planted exceptions, measures accuracy, and runs the same job as a COBOL batch | COBOL |
+
+<details>
+<summary><b>More projects</b></summary>
+
+<br/>
+
+- [**gopio**](https://github.com/polarspetroll/gopio): Raspberry Pi GPIO controller package (CGO)
+- [**LiquidCrystalRPI**](https://github.com/polarspetroll/LiquidCrystalRPI): I2C LCD library for Raspberry Pi in Go
+- [**EmailTracker**](https://github.com/polarspetroll/EmailTracker): external image tracking pixel in Go
+- [**EscapeAPI**](https://github.com/polarspetroll/EscapeAPI): an API for escaping different kinds of queries (Ruby)
+- [**TGShop**](https://github.com/polarspetroll/TGShop): Telegram bot with a web interface and caching (Go)
+- [**bad_pico**](https://github.com/polarspetroll/bad_pico): run commands on a computer from a USB stick (Shell)
+
+</details>
+
+
+<br/>
+
 ## About
 
 - MSc Business Analytics student at **Ivey Business School**, Western University
@@ -64,30 +90,6 @@
 
 <br/>
 
-## Featured work
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**dns-signaling-thesis**](https://github.com/polarspetroll/dns-signaling-thesis) | Undergraduate thesis evaluating spoofed-source DNS signaling for emergency communications in censorship-modeled networks | Python |
-| [**ttc-ghost-bus**](https://github.com/polarspetroll/ttc-ghost-bus) | Counts TTC ghost trips with a Go poller and PostgreSQL on k3s/EC2 | Go, PostgreSQL |
-| [**vetvoice-ai**](https://github.com/polarspetroll/vetvoice-ai) | AI phone receptionist for a vet clinic that books, reschedules and cancels appointments by voice | Python, LiveKit, Twilio |
-| [**payment-reconciliation**](https://github.com/polarspetroll/payment-reconciliation) | Matches 50k bank and ERP payments, finds planted exceptions, measures accuracy, and runs the same job as a COBOL batch | COBOL |
-
-<details>
-<summary><b>More projects</b></summary>
-
-<br/>
-
-- [**gopio**](https://github.com/polarspetroll/gopio): Raspberry Pi GPIO controller package (CGO)
-- [**LiquidCrystalRPI**](https://github.com/polarspetroll/LiquidCrystalRPI): I2C LCD library for Raspberry Pi in Go
-- [**EmailTracker**](https://github.com/polarspetroll/EmailTracker): external image tracking pixel in Go
-- [**EscapeAPI**](https://github.com/polarspetroll/EscapeAPI): an API for escaping different kinds of queries (Ruby)
-- [**TGShop**](https://github.com/polarspetroll/TGShop): Telegram bot with a web interface and caching (Go)
-- [**bad_pico**](https://github.com/polarspetroll/bad_pico): run commands on a computer from a USB stick (Shell)
-
-</details>
-
-<br/>
 
 ## Contribution graph
 
